@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>FarmPredict</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='myhome.css') }}">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('services') }}">Services</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Welcome Section -->
+  <main>
+    <div class="home-container">
+      <h1>Welcome to <span class="highlight">FarmPredict</span></h1>
+
+      <p>
+        🌾 Whether you're a seasoned farmer or just starting your agricultural journey, 
+        <strong>FarmPredict</strong> is here to guide you.<br><br>
+        📊 Based on your soil's nutrient values, our system helps you make smart, profitable crop choices.<br><br>
+        🧪 Just get your soil tested, and let our system do the rest!
+      </p>
+
+      <h3>Let’s Start a Smarter Farming Journey 🚜</h3>
+      <h2>Click below to get your crop recommendation:</h2>
+
+      <form action="{{ url_for('prediction') }}">
+        <input type="submit" value="Predict">
+      </form>
+    </div>
+  </main>
+
+</body>
+</html>

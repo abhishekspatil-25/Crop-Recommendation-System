@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>About - FarmPredict</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='myhome.css') }}">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('services') }}">Services</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 style="font-size: 3em; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.6);">
+      About FarmPredict
+    </h1>
+
+    <p style="font-size: 1.4em; line-height: 1.8; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 20px; border-radius: 10px; max-width: 800px; margin: 0 auto;">
+      <strong>FarmPredict</strong> is an intelligent crop recommendation system built to assist farmers in making data-driven decisions.  
+      Using inputs like soil nutrients, temperature, and rainfall, we help predict the most suitable crop for cultivation.  
+      Our goal is to boost yield, reduce losses, and encourage smart agriculture practices.
+    </p>
+  </main>
+</body>
+</html>

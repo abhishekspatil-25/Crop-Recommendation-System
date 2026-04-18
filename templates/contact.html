@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Contact - FarmPredict</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='myhome.css') }}">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('services') }}">Services</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 style="font-size: 3em; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.6);">
+      Contact Us
+    </h1>
+
+    <p style="font-size: 1.4em; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 15px 25px; border-radius: 10px; max-width: 800px; margin: 20px auto;">
+      Have questions or need support? We’re here to help!
+    </p>
+
+    <ul style="font-size: 1.3em; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 20px 30px; border-radius: 10px; list-style: none; max-width: 800px; margin: 0 auto;">
+      <li><strong>Email:</strong> support@farmpredict.com</li>
+      <li><strong>Phone:</strong> +917567973069</li>
+      <li><strong>Address:</strong> FarmPredict ,Dondaicha, Maharashtra, India</li>
+    </ul>
+  </main>
+</body>
+</html>

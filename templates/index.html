@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>FarmPredict - Crop Recommendation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='first.css') }}">
+
+</head>
+<body>
+  <form action="/form" method="post">
+    <label for="Nitrogen">Nitrogen:</label>
+    <input type="text" id="Nitrogen" name="Nitrogen" placeholder="Nitrogen" required>
+
+    <label for="Phosphorus">Phosphorus:</label>
+    <input type="text" id="Phosphorus" name="Phosphorus" placeholder="Phosphorus" required>
+
+    <label for="Potassium">Potassium:</label>
+    <input type="text" id="Potassium" name="Potassium" placeholder="Potassium" required>
+
+    <label for="Temperature">Temperature:</label>
+    <input type="text" id="Temperature" name="Temperature" placeholder="Temperature in Degree Celsius" required>
+
+    <label for="Humidity">Humidity:</label>
+    <input type="text" id="Humidity" name="Humidity" placeholder="Relative Humidity in Percentage" required>
+
+    <label for="ph">ph:</label>
+    <input type="text" id="ph" name="ph" placeholder="ph should be in between 0-14" required>
+
+    <label for="Rainfall">Rainfall:</label>
+    <input type="text" id="Rainfall" name="Rainfall" placeholder="Rainfall in MM" required>
+
+    <input type="submit" value="Predict Your Crop">
+  </form>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Services - FarmPredict</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='myhome.css') }}">
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a href="{{ url_for('about') }}">About</a></li>
+        <li><a href="{{ url_for('services') }}">Services</a></li>
+        <li><a href="{{ url_for('contact') }}">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1 style="font-size: 3em; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.6);">
+      Our Services
+    </h1>
+
+    <ul style="font-size: 1.3em; color: white; background-color: rgba(0, 0, 0, 0.5); padding: 25px 35px; border-radius: 12px; list-style-type: square; max-width: 800px; margin: 0 auto;">
+      <li>Crop recommendation based on soil nutrients</li>
+      <li>Weather-aware crop suggestions</li>
+      <li>Improved yield forecasts</li>
+      <li>Farmer-friendly interface with simple inputs</li>
+      <li>Support for sustainable agriculture</li>
+    </ul>
+  </main>
+</body>
+</html>
